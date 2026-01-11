@@ -1,0 +1,17 @@
+{
+  "name": "snusoclock-vercel",
+  "version": "1.0.0",
+  "description": "Snus O'Clock shop with Vercel serverless functions",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build step needed'",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "vercel": "^32.0.0"
+  }
+}
